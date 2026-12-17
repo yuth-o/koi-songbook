@@ -509,7 +509,7 @@ const STORAGE_KEY = 'koi_songbook_v5_456songs';
 const GUIDE_STORAGE_KEY = 'koi_songbook_guide_board_v2';
 const THEME_STORAGE_KEY = 'koi_songbook_theme_v1';
 const ADMIN_AUTH_KEY = 'koi_songbook_admin_unlocked_v1';
-const ADMIN_PASSCODE = '0321';
+const ADMIN_PASSCODE = '0216';
 
 const SUPABASE_URL = 'https://iyrzunppvureeisutght.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_PN2geANl2WMM_WX7IL_5_Q_RBnkznWk';
